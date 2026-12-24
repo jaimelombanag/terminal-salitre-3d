@@ -1,0 +1,700 @@
+﻿empresa,departamento,destino,modulo
+Alianza,Cundinamarca,Briceño,3 Rojo
+Alianza,Cundinamarca,Choconta,3 Rojo
+Alianza,Cundinamarca,Cogua,3 Rojo
+Alianza,Cundinamarca,Gachancipa,3 Rojo
+Alianza,Cundinamarca,Gama,3 Rojo
+Alianza,Cundinamarca,Nemocon,3 Rojo
+Alianza,Cundinamarca,Ubala,3 Rojo
+Alianza,Cundinamarca,Villapinzon,3 Rojo
+Alianza,Cundinamarca,Zipaquira,3 Rojo
+Arimena,Meta,Acacias,2 Azul
+Arimena,Meta,Granada,2 Azul
+Arimena,Meta,Guamal,2 Azul
+Arimena,Meta,Villavicencio,2 Azul
+Autofusa,Cundinamarca,Chinauta,1 Amarillo
+Autofusa,Cundinamarca,Fusagasuga,1 Amarillo
+Autofusa,Cundinamarca,Girardot,1 Amarillo
+Autofusa,Cundinamarca,San Bernardo,1 Amarillo
+Autofusa,Tolima,Alpujarra,1 Amarillo
+Autofusa,Tolima,Carmen de apicala,1 Amarillo
+Autofusa,Tolima,Chicoral,1 Amarillo
+Autofusa,Tolima,Dolores,1 Amarillo
+Autofusa,Tolima,Espinal,1 Amarillo
+Autofusa,Tolima,Guamo,1 Amarillo
+Autofusa,Tolima,Ibague,1 Amarillo
+Autofusa,Tolima,Icononzo,1 Amarillo
+Autofusa,Tolima,Melgar,1 Amarillo
+Autofusa,Tolima,Natagaima,1 Amarillo
+Autofusa,Tolima,Patecuinde,1 Amarillo
+Autofusa,Tolima,Prado,1 Amarillo
+Autofusa,Tolima,Purificacion,1 Amarillo
+Autofusa,Tolima,Saldaña,1 Amarillo
+Autofusa,Tolima,Villarica,1 Amarillo
+Autolineas Las Acacias,Boyaca,Guarinosito,1 Amarillo
+Autolineas Las Acacias,Cundinamarca,Chinauta,1 Amarillo
+Autolineas Las Acacias,Cundinamarca,Girardot,1 Amarillo
+Autolineas Las Acacias,Cundinamarca,Guaduas,1 Amarillo
+Autolineas Las Acacias,Cundinamarca,Sasaima,1 Amarillo
+Autolineas Las Acacias,Cundinamarca,Villeta,1 Amarillo
+Autolineas Las Acacias,Tolima,Melgar,1 Amarillo
+Autollanos,Meta,Granada,2 Azul
+Autollanos,Meta,Puerto Lopez,2 Azul
+Autollanos,Meta,Villavicencio,2 Azul
+Berlinas Del Fonce,Atlantico,Barranquilla,3 Rojo
+Berlinas Del Fonce,Bolivar,Cartagena,3 Rojo
+Berlinas Del Fonce,Cesar,Aguachica,3 Rojo
+Berlinas Del Fonce,Cesar,Bosconia,3 Rojo
+Berlinas Del Fonce,Cesar,Curumani,3 Rojo
+Berlinas Del Fonce,Cesar,San Alberto,3 Rojo
+Berlinas Del Fonce,Magdalena,Cienaga,3 Rojo
+Berlinas Del Fonce,Magdalena,Santa Marta,3 Rojo
+Berlinas Del Fonce,Norte de Santander,Cucuta,3 Rojo
+Berlinas Del Fonce,Norte de Santander,Pamplona,3 Rojo
+Berlinas Del Fonce,Santander,Bucaramanga,3 Rojo
+Cointrasur,Antioquia,San Luis,1 Amarillo
+Cointrasur,Tolima,Chaparral,1 Amarillo
+Cointrasur,Tolima,Coyaima,1 Amarillo
+Cointrasur,Tolima,Espinal,1 Amarillo
+Cointrasur,Tolima,Guamo,1 Amarillo
+Cointrasur,Tolima,Ortega,1 Amarillo
+Cointrasur,Tolima,Planadas,1 Amarillo
+Cointrasur,Tolima,Rio Blanco,1 Amarillo
+Cointrasur,Tolima,San Antonio,1 Amarillo
+Concorde,Atlantico,Barranquilla,3 Rojo y 4 Verde
+Concorde,Bolivar,Cartagena,3 Rojo y 4 Verde
+Concorde,Boyaca,Duitama,3 Rojo y 4 Verde
+Concorde,Boyaca,Sogamoso,3 Rojo y 4 Verde
+Concorde,Boyaca,Tunja,3 Rojo y 4 Verde
+Concorde,Casanare,Yopal,3 Rojo y 4 Verde
+Concorde,Norte de Santander,Cucuta,3 Rojo y 4 Verde
+Concorde,Norte de Santander,Pamplona,3 Rojo y 4 Verde
+Concorde,Santander,Bucaramanga,3 Rojo y 4 Verde
+Concorde,Santander,Malaga,3 Rojo y 4 Verde
+Concorde,Santander,Socorro,3 Rojo y 4 Verde
+Continentalbus,Valle del Cauca,Palmira,1 Amarillo
+Continentalbus,Valle del Cauca,Tulua,1 Amarillo
+Coomotor,Antioquia,San Vicente,1 Amarillo
+Coomotor,Boyaca,Santana,1 Amarillo
+Coomotor,Caqueta,El Doncello,1 Amarillo
+Coomotor,Caqueta,Paujil,1 Amarillo
+Coomotor,Caqueta,Puerto Rico,1 Amarillo
+Coomotor,Caqueta,San Vicente Del Caguan,1 Amarillo
+Coomotor,Huila,Acevedo,1 Amarillo
+Coomotor,Huila,Aipe,1 Amarillo
+Coomotor,Huila,Algeciras,1 Amarillo
+Coomotor,Huila,Garzon,1 Amarillo
+Coomotor,Huila,Gigante,1 Amarillo
+Coomotor,Huila,Guadalupe,1 Amarillo
+Coomotor,Huila,Hobo,1 Amarillo
+Coomotor,Huila,Neiva,1 Amarillo
+Coomotor,Huila,Paicol,1 Amarillo
+Coomotor,Huila,Pitalito,1 Amarillo
+Coomotor,Huila,San Agustin,1 Amarillo
+Coomotor,Huila,Suaza,1 Amarillo
+Coomotor,Huila,Tesalia,1 Amarillo
+Coomotor,Huila,Timana,1 Amarillo
+Coomotor,Meta,Puerto Rico,1 Amarillo
+Coomotor,Putumayo,Mocoa,1 Amarillo
+Coomotor,Putumayo,Puerto Asis,1 Amarillo
+Coomotor,Putumayo,Puerto Caicedo,1 Amarillo
+Coomotor,Putumayo,Villagarzon,1 Amarillo
+Coomotor,Tolima,Espinal,1 Amarillo
+Coomotor,Tolima,Melgar,1 Amarillo
+Coomotor,Tolima,Natagaima,1 Amarillo
+Coomotor,Tolima,Saldaña,1 Amarillo
+Coomotor,Tolima,Villalobos,1 Amarillo
+Coomotorflorencia,Caqueta,El Doncello,1 Amarillo
+Coomotorflorencia,Caqueta,Esmeralda,1 Amarillo
+Coomotorflorencia,Caqueta,Florencia,1 Amarillo
+Coomotorflorencia,Caqueta,Paujil,1 Amarillo
+Coomotorflorencia,Caqueta,Puerto Rico,1 Amarillo
+Coomotorflorencia,Caqueta,San Vicente Del Caguan,1 Amarillo
+Coomotorflorencia,Huila,Garzon,1 Amarillo
+Coomotorflorencia,Huila,Gigante,1 Amarillo
+Coomotorflorencia,Huila,Hobo,1 Amarillo
+Coomotorflorencia,Huila,Neiva,1 Amarillo
+Coonorte,Antioquia,Marinilla,2 Azul
+Coonorte,Antioquia,Medellin,2 Azul
+Coonorte,Antioquia,Yarumal,2 Azul
+Coonorte,Cordoba,La Apartada,2 Azul
+Coonorte,Cordoba,Planeta Rica,2 Azul
+Coonorte,Cordoba,Puerto Libertador,2 Azul
+Coonorte,Risaralda,Santuario,2 Azul
+Coonorte,Tolima,Honda,2 Azul
+Coopuertos,Caldas,La Dorada,2 Azul
+Coopuertos,Cundinamarca,Guaduas,2 Azul
+Coopuertos,Cundinamarca,Villeta,2 Azul
+Cootracar,Magdalena,Aracata,4 Verde
+Cootracar,Magdalena,Santa Marta,4 Verde
+Cootranscaqueza,Cundinamarca,Caqueza,2 Azul
+Cootranscaqueza,Cundinamarca,Choachi,2 Azul
+Cootranscaqueza,Cundinamarca,Une,2 Azul
+Cootransfusa,Caldas,Victoria,1 Amarillo
+Cootransfusa,Cundinamarca,Agua De Dios,1 Amarillo
+Cootransfusa,Cundinamarca,Carmen de apicala,1 Amarillo
+Cootransfusa,Cundinamarca,Fusagasuga,1 Amarillo
+Cootransfusa,Cundinamarca,Girardot,1 Amarillo
+Cootransfusa,Cundinamarca,Granada,1 Amarillo
+Cootransfusa,Cundinamarca,Hato Las Margaritas,1 Amarillo
+Cootransfusa,Cundinamarca,Mesitas Del Colegio,1 Amarillo
+Cootransfusa,Cundinamarca,Mundo Nuevo,1 Amarillo
+Cootransfusa,Cundinamarca,Nazareth,1 Amarillo
+Cootransfusa,Cundinamarca,Nilo,1 Amarillo
+Cootransfusa,Cundinamarca,Pandi,1 Amarillo
+Cootransfusa,Cundinamarca,Pandi,Modulo Taquillas
+Cootransfusa,Cundinamarca,San Gabriel,1 Amarillo
+Cootransfusa,Cundinamarca,San Juan Del Sumapaz,1 Amarillo
+Cootransfusa,Tolima,Cunday,1 Amarillo
+Cootransfusa,Tolima,Melgar,1 Amarillo
+Cootransgirardot,Huila,Campoalegre,1 Amarillo
+Cootransgirardot,Tolima,Cunday,1 Amarillo
+Cootransgirardot,Tolima,Melgar,1 Amarillo
+Cootransgirardot,Tolima,Villarica,1 Amarillo
+Cootranshuila,Caqueta,Florencia,1 Amarillo
+Cootranshuila,Huila,Aipe,1 Amarillo
+Cootranshuila,Huila,Altamira,1 Amarillo
+Cootranshuila,Huila,Campo alegre,1 Amarillo
+Cootranshuila,Huila,Garzon,1 Amarillo
+Cootranshuila,Huila,Gigante,1 Amarillo
+Cootranshuila,Huila,Guadalupe,1 Amarillo
+Cootranshuila,Huila,Hobo,1 Amarillo
+Cootranshuila,Huila,Isnos,1 Amarillo
+Cootranshuila,Huila,La Plata,1 Amarillo
+Cootranshuila,Huila,Neiva,1 Amarillo
+Cootranshuila,Huila,Paicol,1 Amarillo
+Cootranshuila,Huila,Pitalito,1 Amarillo
+Cootranshuila,Huila,San Agustin,1 Amarillo
+Cootranshuila,Huila,Suaza,1 Amarillo
+Cootranshuila,Huila,Tesalia,1 Amarillo
+Cootranshuila,Huila,Timana,1 Amarillo
+Cootranshuila,Putumayo,Mocoa,1 Amarillo
+Cootranshuila,Tolima,Espinal,1 Amarillo
+Cootranshuila,Tolima,Guamo,1 Amarillo
+Cootranshuila,Tolima,Herveo,1 Amarillo
+Cootranshuila,Tolima,Natagaima,1 Amarillo
+Cootranshuila,Tolima,Saldaña,1 Amarillo
+Cootransmayo,Huila,Garzon,1 Amarillo
+Cootransmayo,Huila,Gigante,1 Amarillo
+Cootransmayo,Huila,Pitalito,1 Amarillo
+Cootransmayo,Putumayo,La hormiga,1 Amarillo
+Cootransmayo,Putumayo,Mocoa,1 Amarillo
+Cootransmayo,Putumayo,Orito,1 Amarillo
+Cootransmayo,Putumayo,Puerto Asis,1 Amarillo
+Cootransmayo,Putumayo,Villagarzon,1 Amarillo
+Cootransnorte,Tolima,Herbeo,2 Azul
+Cootranstequendama,Cundinamarca,Anapoima,1 Amarillo
+Cootranstequendama,Cundinamarca,Girardot,1 Amarillo
+Cootranstequendama,Cundinamarca,Mesitas Del Colegio,1 Amarillo
+Cootranstequendama,Cundinamarca,San Antonio Del Tequendama,1 Amarillo
+Cootranstequendama,Cundinamarca,San Gabriel,1 Amarillo
+Cootranstequendama,Cundinamarca,Santandercito,1 Amarillo
+Cootranstequendama,Cundinamarca,Silvania,1 Amarillo
+Cootranstequendama,Cundinamarca,Tena,1 Amarillo
+Cootranstequendama,Cundinamarca,Tocaima,1 Amarillo
+Cootranstequendama,Cundinamarca,Tocaima,1 Amarillo y 2 Azul
+Cootranstequendama,Cundinamarca,Viota,1 Amarillo
+Cootranstequendama,Cundinamarca,Zoologico De Santa Cruz,1 Amarillo
+Cootranstequendama,Tolima,San Antonio,1 Amarillo
+Cooveracruz,Cundinamarca,Agua De Dios,1 Amarillo
+Cooveracruz,Cundinamarca,Viota,1 Amarillo
+Copetran,Antioquia,San Roque,3 Rojo
+Copetran,Atlantico,Barranquilla,3 Rojo
+Copetran,Bolivar,Cartagena,3 Rojo
+Copetran,Bolivar,Mompox,3 Rojo
+Copetran,Cesar,Codazzi,3 Rojo
+Copetran,Cesar,Curumani,3 Rojo
+Copetran,Cesar,El Copey,3 Rojo
+Copetran,Cesar,La Jagua de Ibirico,3 Rojo
+Copetran,Cesar,Pailitas,3 Rojo
+Copetran,Cesar,Valledupar,3 Rojo
+Copetran,Cundinamarca,San Juan,3 Rojo
+Copetran,La Guajira,Fonseca,3 Rojo
+Copetran,La Guajira,Maicao,3 Rojo
+Copetran,La Guajira,Riohacha,3 Rojo
+Copetran,Magdalena,El Banco,3 Rojo
+Copetran,Magdalena,Fundacion,4 Verde
+Copetran,Magdalena,Plato,3 Rojo
+Copetran,Meta,San Martin,3 Rojo
+Copetran,Norte de Santander,Cucuta,3 Rojo
+Copetran,Santander,Barrancabermeja,3 Rojo
+Copetran,Santander,Bucaramanga,3 Rojo
+Copetran,Sucre,Ovejas,3 Rojo
+Cotrans,Boyaca,Belen,3 Rojo
+Cotrans,Boyaca,Cerinza,3 Rojo
+Cotrans,Boyaca,Duitama,3 Rojo
+Cotrans,Boyaca,La Capilla,3 Rojo
+Cotrans,Boyaca,Soata,3 Rojo
+Cotrans,Boyaca,Susacon,3 Rojo
+Cotrans,Boyaca,Tipacoque,3 Rojo
+Cotrans,Norte de Santander,Cerrito,3 Rojo
+Cotrans,Norte de Santander,Chitaga,3 Rojo
+Cotrans,Norte de Santander,Cucuta,3 Rojo
+Cotrans,Norte de Santander,Pamplona,3 Rojo
+Cotrans,Norte de Santander,Presidente,3 Rojo
+Cotrans,Santander,Capitanejo,3 Rojo
+Cotrans,Santander,Concepcion,3 Rojo
+Cotrans,Santander,Malaga,3 Rojo
+Cotrans,Santander,Peralonso,3 Rojo
+Empresa Arauca,Antioquia,Medellin,2 Azul
+Empresa Arauca,Choco,Quibdo,2 Azul
+Expreso Bolivariano,Antioquia,Medellin,2 Azul
+Expreso Bolivariano,Caldas,La Dorada,2 Azul
+Expreso Bolivariano,Caldas,Manizales,2 Azul
+Expreso Bolivariano,Cundinamarca,Girardot,1 Amarillo
+Expreso Bolivariano,Huila,Neiva,1 Amarillo
+Expreso Bolivariano,Meta,Acacias,2 Azul
+Expreso Bolivariano,Meta,Granada,2 Azul
+Expreso Bolivariano,Nariño,Ipiales,1 Amarillo
+Expreso Bolivariano,Nariño,Pasto,1 Amarillo
+Expreso Bolivariano,Putumayo,Mocoa,1 Amarillo
+Expreso Bolivariano,Quindio,Armenia,1 Amarillo
+Expreso Bolivariano,Risaralda,Pereira,1 Amarillo
+Expreso Bolivariano,Tolima,Espinal,1 Amarillo
+Expreso Bolivariano,Tolima,Ibague,1 Amarillo
+Expreso Bolivariano,Tolima,Melgar,1 Amarillo
+Expreso Bolivariano,Valle del Cauca,Cali,1 Amarillo
+Expreso Brasilia,Antioquia,Medellin,2 Azul
+Expreso Brasilia,Atlantico,Barranquilla,3 Rojo
+Expreso Brasilia,Bolivar,Cartagena,3 Rojo
+Expreso Brasilia,Bolivar,Magangue,3 Rojo
+Expreso Brasilia,Caldas,La Dorada,2 Azul
+Expreso Brasilia,Cesar,Bosconia,3 Rojo
+Expreso Brasilia,Cesar,Codazzi,3 Rojo
+Expreso Brasilia,Cesar,Curumani,3 Rojo
+Expreso Brasilia,Cesar,El Copey,3 Rojo
+Expreso Brasilia,Cesar,Pelaya,3 Rojo
+Expreso Brasilia,Cesar,Valledupar,3 Rojo
+Expreso Brasilia,Cordoba,Cienaga De Oro,3 Rojo
+Expreso Brasilia,Cordoba,Lorica,3 Rojo
+Expreso Brasilia,Cordoba,Monteria,2 Azul y 3 Rojo
+Expreso Brasilia,Cordoba,Sahagun,3 Rojo
+Expreso Brasilia,Cordoba,San Antero,3 Rojo
+Expreso Brasilia,La Guajira,Maicao,3 Rojo
+Expreso Brasilia,La Guajira,Villa Nueva,3 Rojo
+Expreso Brasilia,Magdalena,Fundacion,3 Rojo
+Expreso Brasilia,Santander,Bucaramanga,3 Rojo
+Expreso Brasilia,Santander,Puerto Araujo,3 Rojo
+Expreso Brasilia,Sucre,Corozal,3 Rojo
+Expreso Brasilia,Sucre,Coveñas,3 Rojo
+Expreso Brasilia,Sucre,Sincelejo,3 Rojo
+Expreso Cundinamarca,Boyaca,Samaca,3 Rojo
+Expreso Cundinamarca,Boyaca,Villa De Leyva,3 Rojo
+Expreso Del Sol (Transgalaxia),Cundinamarca,Anolaima,2 Azul
+Expreso Del Sol (Transgalaxia),Cundinamarca,Cachipay,2 Azul
+Expreso Del Sol (Transgalaxia),Cundinamarca,Facatativa,2 Azul
+Expreso Del Sol (Transgalaxia),Cundinamarca,La Florida,2 Azul
+Expreso Del Sol (Transgalaxia),Cundinamarca,La Mesa,2 Azul
+Expreso Del Sol (Transgalaxia),Cundinamarca,La Vega,2 Azul
+Expreso Del Sol (Transgalaxia),Cundinamarca,Mosquera,2 Azul
+Expreso Del Sol (Transgalaxia),Cundinamarca,Nocaima,2 Azul
+Expreso Del Sol (Transgalaxia),Cundinamarca,Zipacon,2 Azul
+Expreso Gaviota,Boyaca,Chiquinquira,3 Rojo
+Expreso Gaviota,Boyaca,La Victoria,3 Rojo
+Expreso Gaviota,Boyaca,Moniquira,3 Rojo
+Expreso Gaviota,Boyaca,Muzo,3 Rojo
+Expreso Gaviota,Boyaca,Otanche,3 Rojo
+Expreso Gaviota,Boyaca,Pauna,3 Rojo
+Expreso Gaviota,Boyaca,Sachica,3 Rojo
+Expreso Gaviota,Boyaca,Sutamarchan,3 Rojo
+Expreso Gaviota,Boyaca,Tunja,3 Rojo
+Expreso Gaviota,Boyaca,Villa De Leyva,3 Rojo
+Expreso Gaviota,Caqueta,Albania,3 Rojo
+Expreso Gaviota,Cundinamarca,Simijaca,3 Rojo
+Expreso Gaviota,Cundinamarca,Susa,3 Rojo
+Expreso Gaviota,Cundinamarca,Sutatausa,3 Rojo
+Expreso Gaviota,Cundinamarca,Tausa,3 Rojo
+Expreso Gaviota,Cundinamarca,Ubate,3 Rojo
+Expreso Gaviota,Santander,Guavata,3 Rojo
+Expreso Gaviota,Santander,Puente Nacional,3 Rojo
+Expreso Los Comuneros,Norte de Santander,La Playa,3 Rojo
+Expreso Palmira,Quindio,Armenia,1 Amarillo
+Expreso Palmira,Risaralda,Pereira,1 Amarillo
+Expreso Palmira,Valle del Cauca,Buenaventura,1 Amarillo
+Expreso Palmira,Valle del Cauca,Buga,1 Amarillo
+Expreso Palmira,Valle del Cauca,Cali,1 Amarillo
+Expreso Paz Del Rio,Arauca,Tame,3 Rojo
+Expreso Paz Del Rio,Boyaca,Chiscas,3 Rojo
+Expreso Paz Del Rio,Boyaca,Chita,3 Rojo
+Expreso Paz Del Rio,Boyaca,Cocuy,3 Rojo
+Expreso Paz Del Rio,Boyaca,Duitama,3 Rojo
+Expreso Paz Del Rio,Boyaca,El Barne,3 Rojo
+Expreso Paz Del Rio,Boyaca,El Cocuy,3 Rojo
+Expreso Paz Del Rio,Boyaca,El Espino,3 Rojo
+Expreso Paz Del Rio,Boyaca,Guacamayas,3 Rojo
+Expreso Paz Del Rio,Boyaca,Guican,3 Rojo
+Expreso Paz Del Rio,Boyaca,Jerico,3 Rojo
+Expreso Paz Del Rio,Boyaca,La Uvita,3 Rojo
+Expreso Paz Del Rio,Boyaca,Paipa,3 Rojo
+Expreso Paz Del Rio,Boyaca,Panqueba,3 Rojo
+Expreso Paz Del Rio,Boyaca,Paz Del Rio,3 Rojo
+Expreso Paz Del Rio,Boyaca,San Mateo,3 Rojo
+Expreso Paz Del Rio,Boyaca,Soata,3 Rojo
+Expreso Paz Del Rio,Boyaca,Socha,3 Rojo
+Expreso Paz Del Rio,Boyaca,Socota,3 Rojo
+Expreso Paz Del Rio,Boyaca,Sogamoso,3 Rojo
+Expreso Paz Del Rio,Boyaca,Susacon,3 Rojo
+Expreso Paz Del Rio,Boyaca,Tipacoque,3 Rojo
+Expreso Paz Del Rio,Boyaca,Tunja,3 Rojo
+Expreso Paz Del Rio,Boyaca,Venados,3 Rojo
+Expreso Paz Del Rio,Casanare,Sacama,3 Rojo
+Expreso gomezvilla,Antioquia,Sabaneta,2 Azul
+Expreso gomezvilla,Bolivar,Arenal,1 Amarillo
+Expreso gomezvilla,Cundinamarca,Arbelaez,1 Amarillo
+Expreso gomezvilla,Cundinamarca,Caparrapi,3 Rojo
+Expreso gomezvilla,Cundinamarca,El Peñon,3 Rojo
+Expreso gomezvilla,Cundinamarca,Fusagasuga,1 Amarillo
+Expreso gomezvilla,Cundinamarca,La Palma,3 Rojo
+Expreso gomezvilla,Cundinamarca,La Peña (Palma),3 Rojo
+Expreso gomezvilla,Cundinamarca,La Peña (Vega),3 Rojo
+Expreso gomezvilla,Cundinamarca,Paime,3 Rojo
+Expreso gomezvilla,Cundinamarca,Pasuncha,3 Rojo
+Expreso gomezvilla,Cundinamarca,Pinipay,3 Rojo
+Expreso gomezvilla,Cundinamarca,San Bernardo,1 Amarillo
+Expreso gomezvilla,Cundinamarca,San Bernardo,3 Rojo
+Expreso gomezvilla,Cundinamarca,San Cayetano,3 Rojo
+Expreso gomezvilla,Cundinamarca,Villeta,2 Azul
+Expreso gomezvilla,Cundinamarca,Yacopi,3 Rojo
+Expreso la Orteguna,Tolima,Espinal,1 Amarillo
+Expreso la Orteguna,Tolima,Guamo,1 Amarillo
+Expreso la Orteguna,Tolima,Ortega,1 Amarillo
+Flota Aguila,Cundinamarca,Alban,2 Azul
+Flota Aguila,Cundinamarca,Guayabal De Siquima,2 Azul
+Flota Aguila,Cundinamarca,La Vega,2 Azul
+Flota Aguila,Cundinamarca,Nimaima,2 Azul
+Flota Aguila,Cundinamarca,Sasaima,2 Azul
+Flota Aguila,Cundinamarca,Subachoque,2 Azul
+Flota Aguila,Cundinamarca,Tabio,2 Azul
+Flota Aguila,Cundinamarca,Tenjo,2 Azul
+Flota Aguila,Cundinamarca,Vergara,2 Azul
+Flota Aguila,Cundinamarca,Viani,2 Azul
+Flota Aguila,Cundinamarca,Villeta,2 Azul
+Flota Aguila,Tolima,Fresno,2 Azul
+Flota Ayacucho,Cauca,La Sierra,2 Azul
+Flota Ayacucho,Cundinamarca,Guayabal De Siquima,2 Azul
+Flota Boyaca,Boyaca,Boavita,1 Amarillo
+Flota Boyaca,Boyaca,Boavita,3 Rojo
+Flota Boyaca,Boyaca,Chiquinquira,3 Rojo
+Flota Boyaca,Boyaca,Garavito,3 Rojo
+Flota Boyaca,Boyaca,Muzo,3 Rojo
+Flota Boyaca,Boyaca,Pauna,3 Rojo
+Flota Boyaca,Boyaca,Paunita,3 Rojo
+Flota Boyaca,Boyaca,Saboya,3 Rojo
+Flota Boyaca,Boyaca,Tinjaca,3 Rojo
+Flota Boyaca,Cundinamarca,Susa,3 Rojo
+Flota Boyaca,Cundinamarca,Ubate,3 Rojo
+Flota Boyaca,Santander,Barbosa,3 Rojo
+Flota Boyaca,Santander,Puente Nacional,3 Rojo
+Flota La Macarena,Boyaca,Chinavita,3 Rojo
+Flota La Macarena,Boyaca,Chivor,3 Rojo
+Flota La Macarena,Boyaca,Garagoa,3 Rojo
+Flota La Macarena,Boyaca,Guateque,3 Rojo
+Flota La Macarena,Boyaca,Macanal,3 Rojo
+Flota La Macarena,Boyaca,Pachavita,3 Rojo
+Flota La Macarena,Boyaca,Tibana,3 Rojo y 4 Verde
+Flota La Macarena,Boyaca,Turmeque,3 Rojo y 4 Verde
+Flota La Macarena,Casanare,Monterrey,3 Rojo
+Flota La Macarena,Casanare,San Luis De Gaceno,3 Rojo
+Flota La Macarena,Casanare,Tauramena,3 Rojo
+Flota La Macarena,Cundinamarca,Girardot,1 Amarillo
+Flota La Macarena,Cundinamarca,Macheta,3 Rojo
+Flota La Macarena,Cundinamarca,Medina,3 Rojo
+Flota La Macarena,Cundinamarca,Paratebueno,3 Rojo
+Flota La Macarena,Cundinamarca,Tibirita,3 Rojo
+Flota La Macarena,Meta,Acacias,2 Azul
+Flota La Macarena,Meta,Cubarral,3 Rojo
+Flota La Macarena,Meta,Cumaral,3 Rojo
+Flota La Macarena,Meta,El Castillo,3 Rojo
+Flota La Macarena,Meta,Granada,2 Azul
+Flota La Macarena,Meta,Guamal,2 Azul
+Flota La Macarena,Meta,Lejanias,2 Azul
+Flota La Macarena,Meta,Mesetas,3 Rojo
+Flota La Macarena,Meta,Puerto Gaitan,2 Azul
+Flota La Macarena,Meta,Puerto Lopez,2 Azul
+Flota La Macarena,Meta,San Juan De Arama,3 Rojo
+Flota La Macarena,Meta,San Martin,2 Azul
+Flota La Macarena,Meta,Villavicencio,2 Azul
+Flota La Macarena,Meta,Vista Hermosa,2 Azul
+Flota La Macarena,Tolima,Melgar,1 Amarillo
+Flota Magdalena,Antioquia,Marinilla,1 Amarillo
+Flota Magdalena,Boyaca,Puerto Boyaca,2 Azul
+Flota Magdalena,Caldas,La Dorada,2 Azul
+Flota Magdalena,Caldas,Riosucio,2 Azul
+Flota Magdalena,Cauca,Santander De Quilichao,1 Amarillo
+Flota Magdalena,Nariño,Pasto,1 Amarillo
+Flota Magdalena,Quindio,Armenia,1 Amarillo
+Flota Magdalena,Risaralda,La Virginia,1 Amarillo
+Flota Magdalena,Risaralda,Pereira,1 Amarillo
+Flota Magdalena,Tolima,Cajamarca,1 Amarillo
+Flota Magdalena,Valle del Cauca,Buenaventura,1 Amarillo
+Flota Magdalena,Valle del Cauca,Buga,1 Amarillo
+Flota Magdalena,Valle del Cauca,Cartago,1 Amarillo
+Flota Magdalena,Valle del Cauca,Sevilla,1 Amarillo
+Flota Rionegro,Antioquia,Sabaneta,2 Azul
+Flota Rionegro,Cundinamarca,Apulo,1 Amarillo
+Flota Rionegro,Cundinamarca,Arbelaez,1 Amarillo
+Flota Rionegro,Cundinamarca,Caparrapi,3 Rojo
+Flota Rionegro,Cundinamarca,Fusagasuga,1 Amarillo
+Flota Rionegro,Cundinamarca,Pacho,3 Rojo
+Flota Rionegro,Cundinamarca,San Bernardo,1 Amarillo
+Flota Rionegro,Cundinamarca,Villeta,2 Azul
+Flota San Vicente,Cundinamarca,Apulo,2 Azul
+Flota San Vicente,Cundinamarca,Girardot,2 Azul
+Flota San Vicente,Cundinamarca,La Mesa,2 Azul
+Flota San Vicente,Cundinamarca,Tocaima,2 Azul
+Flota San Vicente,Tolima,Ibague,2 Azul
+Flota Santafe,Antioquia,San Francisco,2 Azul
+Flota Santafe,Antioquia,San Pedro,2 Azul
+Flota Santafe,Cordoba,San Carlos,2 Azul y 3 Rojo
+Flota Santafe,Cundinamarca,Guaduas,2 Azul
+Flota Santafe,Cundinamarca,Quebradanegra,2 Azul
+Flota Santafe,Cundinamarca,Supata,2 Azul
+Flota Santafe,Cundinamarca,Utica,2 Azul
+Flota Santafe,Cundinamarca,Vergara,2 Azul
+Flota Santafe,Cundinamarca,Villeta,2 Azul
+Flota Santafe,Nariño,San Pablo,2 Azul
+Flota Zipa,Cundinamarca,Pacho,2 Azul
+Gran Transportadora Rio Tax,Caldas,La Dorada,4 Verde
+Gran Transportadora Rio Tax,Caldas,Manizalez,4 Verde
+Gran Transportadora Rio Tax,Tolima,Mariquita,4 Verde
+La Esperanza,Caldas,Manzanares,2 Azul
+La Esperanza,Caldas,Pensilvania,2 Azul
+La Esperanza,Caldas,Samana,2 Azul
+La Esperanza,Cundinamarca,Chaguani,2 Azul
+La Esperanza,Cundinamarca,Puli,2 Azul
+La Esperanza,Tolima,Petaqueros,2 Azul
+Libertadores(Autoboy-Sugamuxi-Coflonorte),Arauca,Arauca,3 Rojo
+Libertadores(Autoboy-Sugamuxi-Coflonorte),Arauca,Arauquita,3 Rojo
+Libertadores(Autoboy-Sugamuxi-Coflonorte),Arauca,Fortul,3 Rojo
+Libertadores(Autoboy-Sugamuxi-Coflonorte),Arauca,Panama,3 Rojo
+Libertadores(Autoboy-Sugamuxi-Coflonorte),Arauca,Saravena,3 Rojo
+Libertadores(Autoboy-Sugamuxi-Coflonorte),Arauca,Tame,3 Rojo
+Libertadores(Autoboy-Sugamuxi-Coflonorte),Boyaca,Cocuy,3 Rojo
+Libertadores(Autoboy-Sugamuxi-Coflonorte),Boyaca,Duitama,3 Rojo
+Libertadores(Autoboy-Sugamuxi-Coflonorte),Boyaca,Guacamayas,3 Rojo
+Libertadores(Autoboy-Sugamuxi-Coflonorte),Boyaca,Guateque,3 Rojo
+Libertadores(Autoboy-Sugamuxi-Coflonorte),Boyaca,Paipa,3 Rojo
+Libertadores(Autoboy-Sugamuxi-Coflonorte),Boyaca,Pajarito,3 Rojo
+Libertadores(Autoboy-Sugamuxi-Coflonorte),Boyaca,Panqueba,3 Rojo
+Libertadores(Autoboy-Sugamuxi-Coflonorte),Boyaca,Raquira,Modulo Taquillas
+Libertadores(Autoboy-Sugamuxi-Coflonorte),Boyaca,Sachica,3 Rojo
+Libertadores(Autoboy-Sugamuxi-Coflonorte),Boyaca,Sogamoso,3 Rojo
+Libertadores(Autoboy-Sugamuxi-Coflonorte),Boyaca,Sotaquira,3 Rojo
+Libertadores(Autoboy-Sugamuxi-Coflonorte),Boyaca,Sutamarchan,3 Rojo
+Libertadores(Autoboy-Sugamuxi-Coflonorte),Boyaca,Tibasosa,3 Rojo
+Libertadores(Autoboy-Sugamuxi-Coflonorte),Boyaca,Tunja,3 Rojo
+Libertadores(Autoboy-Sugamuxi-Coflonorte),Boyaca,Venado,3 Rojo
+Libertadores(Autoboy-Sugamuxi-Coflonorte),Boyaca,Villa De Leyva,3 Rojo
+Libertadores(Autoboy-Sugamuxi-Coflonorte),Casanare,Aguazul,3 Rojo
+Libertadores(Autoboy-Sugamuxi-Coflonorte),Casanare,Hato Corozal,3 Rojo
+Libertadores(Autoboy-Sugamuxi-Coflonorte),Casanare,Monterrey,2 Azul
+Libertadores(Autoboy-Sugamuxi-Coflonorte),Casanare,Paz De Ariporo,3 Rojo
+Libertadores(Autoboy-Sugamuxi-Coflonorte),Casanare,Pore,3 Rojo
+Libertadores(Autoboy-Sugamuxi-Coflonorte),Casanare,San Luis De Gaceno,3 Rojo
+Libertadores(Autoboy-Sugamuxi-Coflonorte),Casanare,Villa Nueva,3 Rojo
+Libertadores(Autoboy-Sugamuxi-Coflonorte),Casanare,Yopal,3 Rojo
+Libertadores(Autoboy-Sugamuxi-Coflonorte),Cordoba,Pueblo Nuevo,3 Rojo
+Libertadores(Autoboy-Sugamuxi-Coflonorte),Meta,Villavicencio,3 Rojo
+Libertadores(Autoboy-Sugamuxi-Coflonorte),Santander,Piedecuesta,3 Rojo
+Lineas Verdes,Caqueta,Florencia,1 Amarillo
+Lineas Verdes,Huila,Aipe,1 Amarillo
+Lineas Verdes,Huila,Garzon,1 Amarillo
+Lineas Verdes,Huila,Hobo,1 Amarillo
+Lineas Verdes,Huila,La Plata,1 Amarillo
+Lineas Verdes,Huila,Pitalito,1 Amarillo
+Lineas Verdes,Huila,San Agustin,1 Amarillo
+Lineas Verdes,Huila,Tesalia,1 Amarillo
+Lineas Verdes,Huila,Timana,1 Amarillo
+Lineas Verdes,Tolima,Espinal,1 Amarillo
+Lineas Verdes,Tolima,Guamo,1 Amarillo
+Lineas Verdes,Tolima,Natagaima,1 Amarillo
+Lineas Verdes,Tolima,Saldaña,1 Amarillo
+Los Delfines,Boyaca,Campo hermoso,3 Rojo
+Los Delfines,Boyaca,Jenesano,4 Verde
+Los Delfines,Boyaca,Miraflores,4 Verde
+Los Delfines,Boyaca,Ramiriqui,4 Verde
+Los Delfines,Boyaca,Ventaquemada,4 Verde y 3 Rojo
+Los Delfines,Boyaca,Viracacha,4 Verde
+Los Delfines,Boyaca,Zetaquira,4 Verde y 3 Rojo
+Omega,Antioquia,Puerto Berrio,3 Rojo
+Omega,Bolivar,Mompox,3 Rojo
+Omega,Boyaca,Chitaraque,3 Rojo
+Omega,Boyaca,Moniquira,3 Rojo
+Omega,Boyaca,Olival,3 Rojo
+Omega,Boyaca,Santana,3 Rojo
+Omega,Cesar,Tamalameque,3 Rojo
+Omega,Norte de Santander,Cucuta,3 Rojo
+Omega,Norte de Santander,Ocaña,3 Rojo
+Omega,Santander,Barbosa,3 Rojo
+Omega,Santander,Barrancabermeja,3 Rojo
+Omega,Santander,Bucaramanga,3 Rojo
+Omega,Santander,Charala,3 Rojo
+Omega,Santander,Cimitarra,3 Rojo
+Omega,Santander,Landazuri,3 Rojo
+Omega,Santander,Oiba,3 Rojo
+Omega,Santander,Puerto Parra,3 Rojo
+Omega,Santander,San Gil,3 Rojo
+Omega,Santander,Socorro,3 Rojo
+Omega,Santander,Suaita,3 Rojo
+Omega,Santander,Velez,3 Rojo
+Rapido Duitama,Boyaca,Choconta,3 Rojo
+Rapido Duitama,Boyaca,Duitama,3 Rojo
+Rapido Duitama,Boyaca,El Cocuy,3 Rojo
+Rapido Duitama,Boyaca,Jerico,3 Rojo
+Rapido Duitama,Boyaca,Miraflores,3 Rojo
+Rapido Duitama,Boyaca,Paipa,3 Rojo
+Rapido Duitama,Boyaca,Paz Del Rio,3 Rojo
+Rapido Duitama,Boyaca,Pesca,3 Rojo
+Rapido Duitama,Boyaca,Socha,3 Rojo
+Rapido Duitama,Boyaca,Sogamoso,3 Rojo
+Rapido Duitama,Boyaca,Susacon,3 Rojo
+Rapido Duitama,Boyaca,Tibana,3 Rojo
+Rapido Duitama,Boyaca,Tipacoque,3 Rojo
+Rapido Duitama,Boyaca,Tunja,3 Rojo
+Rapido Duitama,Boyaca,Turmeque,3 Rojo
+Rapido Duitama,Cundinamarca,Villapinzon,3 Rojo
+Rapido El Carmen,Boyaca,Chiquinquira,3 Rojo
+Rapido El Carmen,Boyaca,San Miguel De Sema,3 Rojo
+Rapido El Carmen,Cundinamarca,Anapoima,2 Azul
+Rapido El Carmen,Cundinamarca,Anoloima,2 Azul
+Rapido El Carmen,Cundinamarca,Apulo,2 Azul
+Rapido El Carmen,Cundinamarca,Cachipay,2 Azul
+Rapido El Carmen,Cundinamarca,Carmen de carupa,3 Rojo
+Rapido El Carmen,Cundinamarca,Cucunuba,3 Rojo
+Rapido El Carmen,Cundinamarca,Fuquene,3 Rojo
+Rapido El Carmen,Cundinamarca,Guacheta,3 Rojo
+Rapido El Carmen,Cundinamarca,La Mesa,2 Azul
+Rapido El Carmen,Cundinamarca,Lenguazaque,3 Rojo
+Rapido El Carmen,Cundinamarca,Neusa,3 Rojo
+Rapido El Carmen,Cundinamarca,Simijaca,3 Rojo
+Rapido El Carmen,Cundinamarca,Susa,3 Rojo
+Rapido El Carmen,Cundinamarca,Sutatausa,3 Rojo
+Rapido El Carmen,Cundinamarca,Tausa,2 Azul
+Rapido El Carmen,Cundinamarca,Tocaima,2 Azul
+Rapido El Carmen,Cundinamarca,Ubate,3 Rojo
+Rapido El Carmen,Cundinamarca,Zipacon,2 Azul
+Rapido El Carmen,Cundinamarca,Zipaquira,3 Rojo
+Rapido Ochoa,Antioquia,Doradal,2 Azul
+Rapido Ochoa,Antioquia,Medellin,2 Azul
+Rapido Ochoa,Bolivar,Mompox,3 Rojo
+Rapido Ochoa,Tolima,Honda,2 Azul
+Rapido Tolima,Antioquia,Medellin,2 Azul
+Rapido Tolima,Boyaca,Puerto Boyaca,2 Azul
+Rapido Tolima,Caldas,Manizales,2 Azul
+Rapido Tolima,Caldas,Marquetalia,2 Azul
+Rapido Tolima,Cundinamarca,La Botica,2 Azul
+Rapido Tolima,Cundinamarca,San Juan,2 Azul
+Rapido Tolima,Cundinamarca,San Juan De Rio Seco,2 Azul
+Rapido Tolima,Huila,Aipe,1 Amarillo
+Rapido Tolima,Santander,San Miguel,2 Azul
+Rapido Tolima,Tolima,Fresno,2 Azul
+Rapido Tolima,Tolima,Guayabal (Armero),2 Azul
+Rapido Tolima,Tolima,Honda,2 Azul
+Rapido Tolima,Tolima,Ibague,1 Amarillo
+Rapido Tolima,Tolima,Melgar,1 Amarillo
+Rapido Tolima,Tolima,Natagaima,1 Amarillo
+Rapido Tolima,Tolima,Palocabildo,2 Azul
+Rapido Tolima,Tolima,Santa Isabel,2 Azul
+Tax La Feria,Caldas,La Dorada,4 Verde
+Tax La Feria,Caldas,Manizalez,4 Verde
+Tax La Feria,Tolima,Honda,4 Verde
+Tax La Feria,Tolima,Mariquita,4 Verde
+Taxisverdes,Caqueta,Florencia,1 Amarillo
+Taxisverdes,Huila,Altamira,1 Amarillo
+Taxisverdes,Huila,Campoalegre,1 Amarillo
+Taxisverdes,Huila,Garzon,1 Amarillo
+Taxisverdes,Huila,Gigante,1 Amarillo
+Taxisverdes,Huila,Hobo,1 Amarillo
+Taxisverdes,Huila,La Plata,1 Amarillo
+Taxisverdes,Tolima,Espinal,1 Amarillo
+Taxisverdes,Tolima,Guamo,1 Amarillo
+Taxisverdes,Tolima,Ibague,1 Amarillo
+Taxisverdes,Tolima,Natagaima,1 Amarillo
+Taxmeta,Meta,Acacias,2 Azul
+Tisquesusa,Caldas,La Dorada,2 Azul
+Tisquesusa,Caldas,Marquetalia,2 Azul
+Tisquesusa,Cundinamarca,Chaguani,2 Azul
+Tisquesusa,Cundinamarca,La Mesa,2 Azul
+Tisquesusa,Cundinamarca,La Vega,2 Azul
+Tisquesusa,Cundinamarca,Nocaima,2 Azul
+Tisquesusa,Cundinamarca,Vergara,2 Azul
+Tisquesusa,Cundinamarca,Viani,2 Azul
+Tisquesusa,Tolima,Honda,2 Azul
+Tisquesusa,Tolima,Mariquita,2 Azul
+Transgacheta,Cundinamarca,Gacheta,4 Verde
+Transgacheta,Cundinamarca,Guasca,4 Verde
+Transgacheta,Cundinamarca,La Calera,4 Verde
+Transgacheta,Cundinamarca,Sueva,4 Verde
+Transipiales,Arauca,Arauquita,1 Amarillo
+Transipiales,Boyaca,Santana,1 Amarillo
+Transipiales,Cundinamarca,San Juan,1 Amarillo
+Transipiales,Huila,Aipe,1 Amarillo
+Transipiales,Huila,Altamira,1 Amarillo
+Transipiales,Huila,Garzon,1 Amarillo
+Transipiales,Huila,Gigante,1 Amarillo
+Transipiales,Huila,Hobo,1 Amarillo
+Transipiales,Huila,Pitalito,1 Amarillo
+Transipiales,Huila,Timana,1 Amarillo
+Transipiales,Nariño,Ipiales,1 Amarillo
+Transipiales,Putumayo,La Dorada,1 Amarillo
+Transipiales,Putumayo,Mocoa,1 Amarillo
+Transipiales,Putumayo,Orito,1 Amarillo
+Transipiales,Putumayo,Puente Caicedo,1 Amarillo
+Transipiales,Putumayo,Puente Mocoa,1 Amarillo
+Transipiales,Putumayo,Puerto Asis,1 Amarillo
+Transipiales,Putumayo,Puerto Caicedo,1 Amarillo
+Transipiales,Putumayo,Villagarzon,1 Amarillo
+Transipiales,Santander,Aratoca,1 Amarillo
+Transipiales,Tolima,Espinal,1 Amarillo
+Transipiales,Tolima,Natagaima,1 Amarillo
+Transipiales,Tolima,Saldaña,1 Amarillo
+Transoriente,Cundinamarca,Caqueza,2 Azul
+Transoriente,Cundinamarca,Choachi,2 Azul
+Transoriente,Cundinamarca,Fomeque,3 Rojo
+Transoriente,Cundinamarca,Guayabetal,2 Azul
+Transoriente,Cundinamarca,Quetame,2 Azul
+Transoriente,Cundinamarca,Ubaque,2 Azul
+Transoriente,Cundinamarca,Ubaque (Por Chipaque),2 Azul
+Transportes Morichal,Casanare,Villa Nueva,2 Azul
+Transportes Morichal,Meta,Acacias,2 Azul
+Transportes Morichal,Meta,Granada,2 Azul
+Transportes Morichal,Meta,Guamal,2 Azul
+Transportes Morichal,Meta,Villavicencio,2 Azul
+Transportes Reina,Boyaca,Chiquinquira,3 Rojo
+Transportes Reina,Boyaca,Otanche,3 Rojo
+Transportes Reina,Boyaca,Tunja,3 Rojo
+Transportes Reina,Boyaca,Villa De Leyva,3 Rojo
+Transportes Reina,Santander,Barbosa,3 Rojo
+Transportes Reina,Santander,La Belleza,3 Rojo
+Transportes Reina,Santander,Oiba,3 Rojo
+Transportes Reina,Santander,San Gil,3 Rojo
+Transportes Reina,Tolima,Alpujarra,1 Amarillo
+Transpurificacion,Tolima,Espinal,1 Amarillo
+Transpurificacion,Tolima,Guamo,1 Amarillo
+Transpurificacion,Tolima,Melgar,1 Amarillo
+Transpurificacion,Tolima,Prado,1 Amarillo
+Transpurificacion,Tolima,Purificacion,1 Amarillo
+Transpurificacion,Tolima,Saldaña,1 Amarillo
+Transyari,Caqueta,Curillo,1 Amarillo
+Transyari,Huila,Acevedo,1 Amarillo
+Valle De Tenza,Antioquia,Sabanalarga,3 Rojo
+Valle De Tenza,Boyaca,Chivor,3 Rojo
+Valle De Tenza,Boyaca,Garagoa,3 Rojo
+Valle De Tenza,Boyaca,Umbita,3 Rojo
+Valle De Tenza,Boyaca,Villa De Leyva,3 Rojo
+Valle De Tenza,Cundinamarca,Chuscales,3 Rojo
+Valle De Tenza,Cundinamarca,Gachala,3 Rojo
+Valle De Tenza,Cundinamarca,Gacheta,3 Rojo
+Valle De Tenza,Cundinamarca,Guasca,3 Rojo
+Valle De Tenza,Cundinamarca,Manta,3 Rojo
+Velosiba,Cundinamarca,Sibate,4 Verde
+Velotax,Cundinamarca,Girardot,1 Amarillo
+Velotax,Quindio,Armenia,1 Amarillo
+Velotax,Risaralda,Pereira,1 Amarillo
+Velotax,Tolima,Cajamarca,1 Amarillo
+Velotax,Tolima,Honda,2 Azul
+Velotax,Tolima,Ibague,1 Amarillo
+Velotax,Tolima,Libano,2 Azul
+Velotax,Tolima,Mariquita,2 Azul
+Velotax,Tolima,Rovira,1 Amarillo
+Velotax,Valle del Cauca,Cali,1 Amarillo

@@ -1,0 +1,132 @@
+<div #lienzo class="lienzo"></div>
+
+@if (estado() === 'cargando') {
+  <p class="aviso">Cargando la terminal…</p>
+}
+@if (estado() === 'error') {
+  <p class="aviso">No se pudo cargar el modelo 3D. Revise que el navegador tenga WebGL activo y recargue.</p>
+}
+
+<button type="button" class="alternar" (click)="paneles.set(!paneles())">{{ paneles() ? 'Ocultar paneles' : 'Ver paneles' }}</button>
+
+<div class="parque" role="status">
+  <span class="titulo">Parque automotor en la terminal</span>
+  <span class="aviso-demo">Prototipo no oficial · datos simulados</span>
+  <strong>{{ parque().actual }}<small> / {{ parque().cupo }} buses</small></strong>
+  <div class="cuenta">
+    <span>Inicial {{ parque().inicial }}</span>
+    <span class="entra">▲ Entraron +{{ parque().ingresos }}</span>
+    <span class="sale">▼ Salieron −{{ parque().salidas }}</span>
+  </div>
+</div>
+
+<aside class="panel izquierda" [hidden]="!paneles()">
+  <h1>Terminal Salitre <small>Simulación de flujo de buses</small></h1>
+
+  <div class="cifras">
+    <div><b>{{ cifras().moviendo }}</b><span>en movimiento</span></div>
+    <div><b>{{ cifras().abordando }}</b><span>abordando</span></div>
+    <div><b>{{ cifras().patio }}</b><span>en patio</span></div>
+    <div><b>{{ cifras().ocupacion }}%</b><span>dársenas ocupadas</span></div>
+  </div>
+
+  <div class="fila">
+    <button type="button" (click)="pausa.set(!pausa())">{{ pausa() ? '▶ Continuar' : '⏸ Pausar' }}</button>
+    <button type="button" (click)="ingresar()">+ Ingresar bus</button>
+  </div>
+
+  <label>
+    Velocidad ×{{ velocidad() }}
+    <input type="range" min="1" max="10" [value]="velocidad()" (input)="velocidad.set(+$any($event.target).value)" />
+  </label>
+  <label>
+    Llegadas: {{ llegadas() }} buses/min
+    <input type="range" min="0" max="40" [value]="llegadas()" (input)="cambiarLlegadas($any($event.target).value)" />
+  </label>
+
+  <div class="fila">
+    <button type="button" (click)="vista('aerea')">Aérea</button>
+    <button type="button" (click)="vista('planta')">Planta</button>
+    <button type="button" (click)="vista('calle')">Rasante</button>
+  </div>
+  <div class="fila">
+    <button type="button" (click)="alternarNoche()">{{ noche() ? 'Día' : 'Noche' }}</button>
+    <button type="button" (click)="alternarEtiquetas()">{{ etiquetas() ? 'Ocultar rótulos' : 'Ver rótulos' }}</button>
+  </div>
+
+  <ul class="leyenda">
+    @for (m of modulos; track m.nombre) {
+      <li><i [style.background]="m.color"></i>{{ m.nombre }}</li>
+    }
+  </ul>
+  <h2 class="sub">Parque por empresa ({{ empresas().length }})</h2>
+  <ul class="leyenda empresas">
+    @for (e of empresas(); track e.nombre) {
+      <li><i [style.background]="e.color"></i>{{ e.nombre }}<b>{{ e.cuantos }}</b></li>
+    }
+  </ul>
+  @if (cifras().cerradas) {
+    <p class="alerta">Vías cerradas: {{ cifras().cerradas }}</p>
+  }
+</aside>
+
+<aside class="panel derecha" [hidden]="!paneles()">
+  <div class="pestanas">
+    <button type="button" [class.activa]="pestana() === 'salidas'" (click)="abrir('salidas')">Próximas salidas</button>
+    <button type="button" [class.activa]="pestana() === 'privada'" (click)="abrir('privada')">Zona privada ({{ zona().length }})</button>
+  </div>
+
+  @if (detalle(); as d) {
+    <section class="ficha">
+      <h2>{{ d.titulo }}</h2>
+      <dl>
+        @for (f of d.filas; track f[0]) {
+          <dt>{{ f[0] }}</dt>
+          <dd>{{ f[1] }}</dd>
+        }
+      </dl>
+      <div class="fila">
+        @if (d.accion) {
+          <button type="button" (click)="accion()">{{ d.accion }}</button>
+        }
+        @if (d.titulo.startsWith('Bus')) {
+          <button type="button" (click)="seguir()">{{ siguiendo() ? 'Soltar cámara' : 'Seguir' }}</button>
+        }
+        <button type="button" (click)="elegir(null)">Cerrar</button>
+      </div>
+    </section>
+  }
+
+  @if (pestana() === 'salidas') {
+  <table>
+    @for (s of salidas(); track s.id) {
+      <tr (click)="elegir({ tipo: 'bus', id: s.id })">
+        <td>
+          <b>{{ s.destino }}</b><span>{{ s.empresa }} · {{ s.placa }}</span>
+        </td>
+        <td class="num">{{ s.seg }} s</td>
+      </tr>
+    }
+  </table>
+    <p class="ayuda">Haga clic en un bus, una dársena o una vía interna. Arrastre para girar, rueda para acercar, clic derecho para desplazar.</p>
+  } @else {
+    <ul class="leyenda servicios">
+      @for (v of porServicio(); track v.nombre) {
+        <li><i [attr.data-servicio]="v.nombre"></i>{{ v.nombre }}<b>{{ v.cuantos }}</b></li>
+      }
+    </ul>
+    <table>
+      @for (b of zona(); track b.id) {
+        <tr (click)="elegir({ tipo: 'bus', id: b.id })">
+          <td>
+            <b>{{ b.placa }}</b><span>{{ b.servicio }} · {{ b.empresa }}</span>
+          </td>
+          <td class="num">{{ b.tiempo }}</td>
+        </tr>
+      }
+    </table>
+    <p class="ayuda">Tiempo simulado: 1 segundo de simulación equivale a 1 minuto. Los que llevan más tiempo van primero.</p>
+  }
+</aside>
+
+<p class="credito">Geometría © colaboradores de OpenStreetMap (ODbL). Empresas, destinos y módulos: consulta oficial de La Terminal. Placas, tiempos, movimientos y ubicación de dársenas son simulados.</p>

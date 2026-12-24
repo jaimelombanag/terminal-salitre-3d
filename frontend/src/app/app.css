@@ -1,0 +1,61 @@
+:host { display: block; position: fixed; inset: 0; color: #e8edf5; }
+.lienzo { position: absolute; inset: 0; }
+.panel { position: absolute; top: 12px; width: 250px; max-height: calc(100% - 100px); overflow: auto; padding: 14px;
+  background: rgb(14 20 30 / 0.86); border: 1px solid #ffffff1f; border-radius: 12px; }
+.panel[hidden] { display: none; }
+.alternar { position: absolute; z-index: 1; bottom: 34px; right: 12px; flex: none; background: rgb(14 20 30 / 0.86); }
+.izquierda { left: 12px; }
+.derecha { right: 12px; }
+h1 { margin: 0 0 10px; font-size: 17px; }
+h1 small { display: block; font-size: 12px; font-weight: 400; color: #9fb0c6; }
+h2 { margin: 0 0 8px; font-size: 13px; text-transform: uppercase; letter-spacing: 0.05em; color: #9fb0c6; }
+section { margin-top: 14px; border-top: 1px solid #ffffff1f; padding-top: 12px; }
+.cifras { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
+.cifras div { background: #ffffff0f; border-radius: 8px; padding: 6px 8px; }
+.cifras b { display: block; font-size: 19px; }
+.cifras span, td span { display: block; font-size: 11px; color: #9fb0c6; }
+.fila { display: flex; gap: 6px; margin-top: 8px; flex-wrap: wrap; }
+button { flex: 1; padding: 7px 8px; border: 0; border-radius: 8px; background: #2b3a52; color: inherit; font: inherit; font-size: 12px; cursor: pointer; }
+button:hover { background: #3a4f70; }
+label { display: block; margin-top: 10px; font-size: 12px; }
+input { width: 100%; }
+.leyenda { list-style: none; margin: 12px 0 0; padding: 0; font-size: 12px; }
+.leyenda i { display: inline-block; width: 10px; height: 10px; margin-right: 7px; border-radius: 2px; }
+table { width: 100%; border-collapse: collapse; font-size: 13px; }
+tr { cursor: pointer; border-bottom: 1px solid #ffffff14; }
+tr:hover { background: #ffffff12; }
+td { padding: 5px 2px; }
+.num { text-align: right; font-variant-numeric: tabular-nums; }
+dl { display: grid; grid-template-columns: auto 1fr; gap: 4px 10px; margin: 0; font-size: 13px; }
+dt { color: #9fb0c6; }
+dd { margin: 0; }
+.ayuda { font-size: 12px; color: #9fb0c6; }
+.alerta { color: #ff9a90; font-size: 12px; }
+.aviso { position: absolute; inset: 45% 0 auto; text-align: center; color: #1a2333; }
+.credito { position: absolute; bottom: 6px; left: 12px; margin: 0; padding: 3px 8px; border-radius: 6px; background: rgb(14 20 30 / 0.7); font-size: 11px; }
+.parque { position: absolute; top: 12px; left: 50%; transform: translateX(-50%); padding: 8px 18px; text-align: center; white-space: nowrap;
+  background: rgb(14 20 30 / 0.9); border: 1px solid #ffffff1f; border-radius: 12px; }
+.parque .titulo { display: block; font-size: 11px; text-transform: uppercase; letter-spacing: 0.06em; color: #9fb0c6; }
+.parque strong { font-size: 36px; font-variant-numeric: tabular-nums; }
+.parque small { font-size: 13px; font-weight: 400; color: #9fb0c6; }
+.aviso-demo { display: block; font-size: 11px; color: #f3d69a; }
+.cuenta { display: flex; gap: 12px; justify-content: center; font-size: 12px; }
+.entra { color: #7dffa0; }
+.sale { color: #ffb08a; }
+.sub { margin: 12px 0 0; }
+.pestanas { display: flex; gap: 6px; margin-bottom: 10px; }
+.pestanas .activa { background: #4d6c9c; }
+.ficha { margin: 0 0 12px; border-top: 0; border-bottom: 1px solid #ffffff1f; padding: 0 0 12px; }
+.servicios { margin: 0 0 8px; }
+.servicios i { background: #ff6a5c; }
+.servicios i[data-servicio='Lavaderos'] { background: #25c7d9; }
+.servicios i[data-servicio='Cambio de aceite'] { background: #b06be0; }
+.leyenda li b { float: right; }
+.empresas { max-height: 190px; overflow: auto; padding-right: 6px; }
+@media (max-width: 1100px) { .panel { top: 108px; max-height: calc(100% - 150px); } }
+@media (max-width: 760px) {
+  .panel { width: auto; left: 8px; right: 8px; }
+  .parque { left: 8px; right: 8px; transform: none; }
+  .izquierda { max-height: 30%; }
+  .derecha { top: auto; bottom: 76px; max-height: 26%; }
+}
