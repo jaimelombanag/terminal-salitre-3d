@@ -163,7 +163,7 @@ export class Red {
     darsenas.forEach((s, i) => {
       let acumulado = 0;
       s.modulo = MODULOS.findIndex((x) => (acumulado += x.peso) / total > i / darsenas.length);
-      s.nombre = `Dársena ${i + 1}`;
+      s.nombre = `Abordaje ${i + 1}`;
     });
     // Puestos de la zona privada: el servicio lo define la cercanía a lavaderos o al cambio de aceite.
     const cuenta = new Map<string, number>();

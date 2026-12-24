@@ -27,7 +27,7 @@
     <div><b>{{ cifras().moviendo }}</b><span>en movimiento</span></div>
     <div><b>{{ cifras().abordando }}</b><span>abordando</span></div>
     <div><b>{{ cifras().patio }}</b><span>en patio</span></div>
-    <div><b>{{ cifras().ocupacion }}%</b><span>dársenas ocupadas</span></div>
+    <div><b>{{ cifras().ocupacion }}%</b><span>abordaje ocupado</span></div>
   </div>
 
   <div class="fila">
@@ -108,7 +108,7 @@
       </tr>
     }
   </table>
-    <p class="ayuda">Haga clic en un bus, una dársena o una vía interna. Arrastre para girar, rueda para acercar, clic derecho para desplazar.</p>
+    <p class="ayuda">Haga clic en un bus, un puesto de abordaje o una vía interna. Arrastre para girar, rueda para acercar, clic derecho para desplazar.</p>
   } @else {
     <ul class="leyenda servicios">
       @for (v of porServicio(); track v.nombre) {
@@ -129,4 +129,4 @@
   }
 </aside>
 
-<p class="credito">Geometría © colaboradores de OpenStreetMap (ODbL). Empresas, destinos y módulos: consulta oficial de La Terminal. Placas, tiempos, movimientos y ubicación de dársenas son simulados.</p>
+<p class="credito">Geometría © colaboradores de OpenStreetMap (ODbL). Empresas, destinos y módulos: consulta oficial de La Terminal. Placas, tiempos, movimientos y ubicación de los puestos de abordaje son simulados.</p>

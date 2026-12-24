@@ -6,7 +6,7 @@ export type Estado = 'a_patio' | 'en_patio' | 'a_darsena' | 'abordando' | 'salie
 export const ESTADOS: Record<Estado, string> = {
   a_patio: 'Hacia el patio',
   en_patio: 'En espera en patio',
-  a_darsena: 'Hacia la dársena',
+  a_darsena: 'Hacia el abordaje',
   abordando: 'Abordando pasajeros',
   saliendo: 'Saliendo de la terminal',
 };
